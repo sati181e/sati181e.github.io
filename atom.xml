@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Komorebi</title>
+  <id>https://sati181e.github.io/</id>
+  <link href="https://sati181e.github.io/" />
+  <link href="https://sati181e.github.io/atom.xml" rel="self" />
+  <author>
+    <name>Sati</name>
+  </author>
+  <updated>2026-12-18T00:00:00+00:00</updated>
+  <entry>
+    <title>What Subtraction Forgets</title>
+    <link href="https://sati181e.github.io/what-subtraction-forgets.html" />
+    <id>https://sati181e.github.io/what-subtraction-forgets.html</id>
+    <summary>I went looking for the hexadecimal equivalent of 6174. Instead I found out what DEAD, BEEF and BABE have in common.</summary>
+    <updated>2026-12-18T00:00:00+00:00</updated>
+  </entry>
+</feed>

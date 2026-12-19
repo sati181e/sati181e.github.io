@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#edc485" stroke-width="1.6">
+ <clipPath id="rim"><circle cx="24" cy="24" r="22"/></clipPath>
+ <circle cx="24" cy="24" r="22"/><g clip-path="url(#rim)">
+ <circle cx="29" cy="16" r="7" fill="#edc485" stroke="none"/>
+ <path d="M-1 25 Q9 16 23 26 T50 24 M-1 29 Q9 20 23 30 T50 28 M-1 33 Q9 24 23 34 T50 32 M-1 37 Q9 28 23 38 T50 36 M-1 41 Q9 32 23 42 T50 40"/></g>
+</svg>

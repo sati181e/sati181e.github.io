@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Komorebi</title>
+    <link>https://sati181e.github.io/</link>
+    <description>Things noticed in the spaces between.</description>
+    <item>
+      <title>What Subtraction Forgets</title>
+      <link>https://sati181e.github.io/what-subtraction-forgets.html</link>
+      <guid>https://sati181e.github.io/what-subtraction-forgets.html</guid>
+      <description>I went looking for the hexadecimal equivalent of 6174. Instead I found out what DEAD, BEEF and BABE have in common.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
